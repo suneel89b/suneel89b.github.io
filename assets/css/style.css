@@ -78,7 +78,8 @@ section.block h2{font-size:clamp(24px,3.4vw,30px);font-weight:600;letter-spacing
 .crumbs a{color:var(--muted)}
 .art-head{padding-block:14px 26px;display:grid;gap:12px}
 .art-head h1{font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.015em}
-.art-head .intro{font-size:18px;color:var(--muted);max-width:62ch}
+.art-head h1{text-wrap:pretty}
+.art-head .intro{font-size:18px;color:var(--muted);max-width:none}
 .team{font-size:14.5px;color:var(--muted)}
 .team b{color:var(--ink);font-weight:600}
 
