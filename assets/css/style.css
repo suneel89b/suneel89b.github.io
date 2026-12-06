@@ -209,3 +209,8 @@ footer .li-icon{color:#0A66C2}
 .check .label{color:var(--accent)}
 .check .hint{display:block;margin-top:6px;font-size:14.5px;color:var(--muted)}
 @media (prefers-color-scheme:dark){.d-back,.d-warm-fill,.d-warm{stroke:#F3C969}.d-warm-fill,.d-warm{fill:#F3C969}.d-warm{stroke:var(--surface)}}
+/* Artifact 5: ethics case */
+.issues{display:grid;gap:16px;margin-top:6px}
+.issues .case h3{font-family:var(--sans);font-size:19px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink)}
+.issues .case dd{margin:2px 0 4px}
+.ticks{margin:0;padding-left:22px;display:grid;gap:6px}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When a Chatbot Gets It Wrong | Suneel Bandarupalli</title>
+<meta name="description" content="Artifact 5: an ethics analysis of the Air Canada chatbot case, with lessons for IT teams deploying customer-facing AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <ul>
+      <li><a href="../../">Home</a></li>
+      <li><a href="../../#about">About</a></li>
+      <li><a href="../../#skills">Skills</a></li>
+      <li><a href="../../#awards">Awards</a></li>
+      <li><a href="../../#artifacts" aria-current="page">Artifacts</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="crumbs"><a href="../../#artifacts">Artifacts</a> / Artifact 5</p>
+
+  <div class="art-head">
+    <span class="label">Artifact 5 · AI ethics case analysis</span>
+    <h1>When a Chatbot Gets It Wrong: Lessons From the Air Canada Case</h1>
+    <p class="intro">An ethics analysis of a real incident in which an airline&rsquo;s website chatbot gave a grieving customer wrong information, and a tribunal held the company responsible. It turns the case into practical lessons for IT teams that deploy customer-facing AI.</p>
+    <p class="team"><b>Individual work.</b> AIML-500: Machine Learning Fundamentals, AI Ethics Critical Thinking assignment.</p>
+  </div>
+
+  <article class="paper">
+    <span class="label">The case</span>
+    <p class="lead">In November 2022, after his grandmother died, Jake Moffatt asked the chatbot on Air Canada&rsquo;s website about bereavement fares. The chatbot told him he could buy a full-price ticket and apply for the discount within 90 days.</p>
+    <p>This was wrong. The airline&rsquo;s own policy page said refunds were not allowed after travel. Air Canada refused the refund and argued that the chatbot was a separate legal entity responsible for its own actions. In February 2024, a British Columbia tribunal rejected that argument and ordered Air Canada to pay about CA$812 in damages, interest, and fees.</p>
+
+    <h2>Three ethical issues</h2>
+    <div class="issues">
+      <section class="case">
+        <span class="label">Issue 1</span>
+        <h3>Accountability for AI outputs</h3>
+        <dl>
+          <dt>Why it matters</dt>
+          <dd>Air Canada tried to treat its chatbot as separate from the company. If that argument had worked, any company could blame its AI for mistakes it would never accept from a human employee.</dd>
+          <dt>What I concluded</dt>
+          <dd>The tribunal said the chatbot was simply part of the website, and the company was responsible for everything on it. To me, AI does not reduce a company&rsquo;s responsibility. It adds a new place where mistakes can happen.</dd>
+          <dt>Mitigation</dt>
+          <dd>Assign a named owner for every customer-facing AI tool, responsible for its accuracy, its updates, and the company&rsquo;s response when it is wrong.</dd>
+        </dl>
+      </section>
+      <section class="case">
+        <span class="label">Issue 2</span>
+        <h3>Consistency with official policy</h3>
+        <dl>
+          <dt>Why it matters</dt>
+          <dd>The chatbot contradicted the policy page on the same website. As a web developer, I know two parts of the same site should never give customers different answers.</dd>
+          <dt>What I concluded</dt>
+          <dd>The bigger problem was design and testing, not one bad answer. The chatbot was not limited to the official policy, and no process caught the conflict. The tribunal also said customers should not have to cross-check a company&rsquo;s own website.</dd>
+          <dt>Mitigation</dt>
+          <dd>Ground policy answers in the official content, link to the source page in every answer, and test common questions before release and after every policy change.</dd>
+        </dl>
+      </section>
+      <section class="case">
+        <span class="label">Issue 3</span>
+        <h3>Vulnerable users and human support</h3>
+        <dl>
+          <dt>Why it matters</dt>
+          <dd>The customer was grieving and traveling for a funeral. The people who rely on chatbots most are often under stress and less able to question what they are told.</dd>
+          <dt>What I concluded</dt>
+          <dd>The money was small, but the real harm was added stress and lost trust. Risk depends not only on the topic, but also on the situation of the person asking.</dd>
+          <dt>Mitigation</dt>
+          <dd>Detect sensitive topics such as bereavement, medical needs, or refunds, offer a clear path to a human agent, and point users to the official policy for final decisions.</dd>
+        </dl>
+      </section>
+    </div>
+
+    <div class="check">
+      <span class="label">Checklist for IT teams deploying a chatbot</span>
+      <ul class="ticks">
+        <li>A named owner is accountable for the chatbot&rsquo;s answers.</li>
+        <li>Policy answers come from approved content and link to the source page.</li>
+        <li>Common questions are tested before release and after every policy change.</li>
+        <li>Sensitive topics are routed to a human agent.</li>
+        <li>Users are told the chatbot may be incomplete and where to find the official policy.</li>
+      </ul>
+    </div>
+  </article>
+
+  <div class="fields">
+    <section class="field">
+      <h2>Description</h2>
+      <div class="prose"><p>A case analysis of a well-documented AI incident. It summarizes the facts, examines three ethical issues (accountability, consistency with official policy, and harm to vulnerable users), and proposes a mitigation for each. For this portfolio version, I added a short checklist that IT teams can use before deploying a customer-facing chatbot.</p></div>
+    </section>
+
+    <section class="field">
+      <h2>Objective</h2>
+      <div class="prose"><p>To practice critical thinking about AI ethics by analyzing a real incident, identifying the ethical issues behind it, and turning them into practical steps that would prevent a similar failure.</p></div>
+    </section>
+
+    <section class="field">
+      <h2>Process</h2>
+      <div class="prose">
+        <p>I reviewed incidents in the AI Incident Database and chose this case because it is well documented, recent, and closely related to my work as a web developer. I validated the facts using the tribunal decision and legal analyses from the American Bar Association and McCarthy T&eacute;trault. For each ethical issue, I explained why I chose it, how my thinking developed, and what solution I would propose.</p>
+        <p>To prepare it for this portfolio, I rewrote the analysis for IT managers who are planning to deploy chatbots, and I added the checklist so the lessons can be applied directly.</p>
+      </div>
+    </section>
+
+    <section class="field">
+      <h2>Tools &amp; Technologies</h2>
+      <div class="prose">
+        <ul>
+          <li>AI Incident Database (case selection)</li>
+          <li>Claude (Anthropic) for research support and validating case details</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="field">
+      <h2>Value Proposition</h2>
+      <div class="prose"><p class="vpq">This analysis helps IT managers avoid a costly and public mistake by showing what can go wrong with a customer-facing chatbot and how to prevent it before launch.</p></div>
+    </section>
+
+    <section class="field">
+      <h2>Unique Value</h2>
+      <div class="prose"><p>It looks at an AI failure from a web developer&rsquo;s point of view. Instead of treating the chatbot as a separate AI system, it treats chatbot answers like any other published content on a website, which must be accurate, consistent, tested, and owned.</p></div>
+    </section>
+
+    <section class="field">
+      <h2>Relevance</h2>
+      <div class="prose"><p>Chatbots are one of the most common ways organizations first bring AI to their customers. This case shows that the company, not the chatbot, is responsible for what it says. For IT teams, that makes ownership, testing, and human escalation part of the job, not optional extras.</p></div>
+    </section>
+
+    <section class="field refs">
+      <h2>References</h2>
+      <div class="prose refs">
+        <p>AI Incident Database. (n.d.). <i>Incident 639: Air Canada chatbot reportedly provides inaccurate bereavement fare information</i>. https://incidentdatabase.ai/cite/639</p>
+        <p>American Bar Association. (2024, February). BC tribunal confirms companies remain liable for information provided by AI chatbot. <i>Business Law Today</i>. https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/</p>
+        <p>McCarthy T&eacute;trault. (2024, February 16). <i>Moffatt v. Air Canada: A misrepresentation by an AI chatbot</i>. TechLex. https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot</p>
+        <p><i>Moffatt v. Air Canada</i>, 2024 BCCRT 149 (British Columbia Civil Resolution Tribunal, February 14, 2024).</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../../#artifacts">&larr; Back to all artifacts</a>
+    <span>&copy; 2026 Suneel Bandarupalli</span>
+    <span class="links"><a href="https://www.linkedin.com/in/suneelb/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="li-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="currentColor"/><path fill="var(--bg)" d="M6.2 9.4h2.6V18H6.2zM7.5 5.3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM10.4 9.4h2.5v1.2h.04c.35-.66 1.2-1.36 2.47-1.36 2.64 0 3.13 1.74 3.13 4V18h-2.6v-4.2c0-1-.02-2.3-1.4-2.3-1.4 0-1.6 1.1-1.6 2.2V18h-2.6z"/></svg><span>LinkedIn</span></a></span>
+  </div>
+</footer>
+</body>
+</html>
